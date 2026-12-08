@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy:#06162d; --navy-2:#0a2c53; --blue:#0878bd; --cyan:#19a5dc;
+  --gold:#d6aa45; --ink:#15243a; --muted:#65758a; --line:#dce5ef;
+  --surface:#fff; --bg:#f2f6fa;
+}
+*{box-sizing:border-box}
+html{min-height:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}
+.hero{min-height:300px;position:relative;overflow:hidden;color:#fff;background:#071a35 url("assets/fundo-tempo.webp") center 43%/cover no-repeat}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,15,35,.94) 0%,rgba(5,31,65,.82) 48%,rgba(0,93,153,.5) 100%)}
+.topline,.hero-copy,.hero-rule{position:relative;z-index:1}
+.topline{max-width:1100px;margin:auto;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{width:190px;height:76px;object-fit:contain;object-position:left center}
+.event-tag{border:1px solid rgba(226,184,91,.75);color:#f0cc7d;padding:8px 13px;font-size:10px;font-weight:700;letter-spacing:1.8px}
+.hero-copy{max-width:1100px;margin:22px auto 0;padding:0 28px 36px}
+.eyebrow{font-size:11px;letter-spacing:2.8px;color:#a9d9f1;font-weight:700;margin:0 0 10px}
+h1{font-family:"Barlow Condensed",Impact,sans-serif;font-size:clamp(42px,7vw,66px);line-height:.98;letter-spacing:.3px;margin:0 0 12px;font-weight:800}
+.subtitle{font-size:15px;line-height:1.6;color:#d6e6f5;max-width:540px;margin:0}
+.hero-rule{height:4px;width:100%;background:linear-gradient(90deg,var(--gold),#e5c879 24%,rgba(229,200,121,0) 75%)}
+.container{max-width:1000px;margin:-25px auto 0;padding:0 22px 54px;position:relative;z-index:2}
+.search-panel{background:#fff;border:1px solid #e2e9f0;border-radius:12px;padding:22px 24px 17px;box-shadow:0 12px 34px rgba(5,28,57,.13)}
+.search-panel label{display:block;font-size:12px;font-weight:700;color:#34465e;margin-bottom:9px}
+.search-wrap{height:54px;border:1px solid #b9c9d9;border-radius:8px;display:flex;align-items:center;padding:0 14px;gap:10px;background:#fff}
+.search-wrap:focus-within{border-color:#1687c4;box-shadow:0 0 0 3px rgba(22,135,196,.12)}
+.search-icon{font-size:27px;line-height:1;color:#5c7894;transform:rotate(-20deg)}
+.search-wrap input{border:0;outline:0;flex:1;min-width:0;font:500 15px Inter,Arial,sans-serif;color:#14263e;background:transparent}
+.search-wrap input::placeholder{color:#8796a8;font-weight:400}
+.clear-btn{border:0;background:#edf3f8;color:#31516e;padding:7px 10px;border-radius:5px;font-weight:600;font-size:11px;cursor:pointer}
+.filters{display:flex;gap:8px;margin-top:15px;flex-wrap:wrap}
+.filter{border:1px solid #d5e0ea;background:#fff;color:#4a6077;padding:8px 14px;border-radius:5px;font-size:12px;font-weight:700;cursor:pointer}
+.filter.active{background:#0b4778;border-color:#0b4778;color:white}
+.result-summary{display:flex;justify-content:space-between;gap:12px;margin-top:16px;padding-top:13px;border-top:1px solid #edf1f5;color:#40546c;font-size:11px}
+#resultCount{font-weight:700}
+#categoryHint{color:#8190a1}
+.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:17px}
+.song-card{background:var(--surface);border:1px solid #e1e8ef;border-left:3px solid #1687c4;border-radius:7px;padding:13px 15px;min-width:0;box-shadow:0 2px 7px rgba(17,43,71,.035)}
+.song-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+.song-category{font-size:9px;text-transform:uppercase;letter-spacing:1px;color:#6c8298;font-weight:700}
+.song-code{font-family:"Barlow Condensed",Inter,sans-serif;font-size:20px;line-height:1;color:#0b4778;font-weight:800;letter-spacing:1px;background:#eaf3fa;border-radius:4px;padding:5px 8px;white-space:nowrap}
+.song-title{font-size:14px;font-weight:700;line-height:1.4;margin:0 0 4px;overflow-wrap:anywhere}
+.song-artist{font-size:12px;color:#63758a;line-height:1.45;overflow-wrap:anywhere}
+.song-att{font-size:10px;color:#8a98a8;margin-top:7px}
+.more-wrap{text-align:center;padding:22px 0}
+.more-btn{border:1px solid #0b4778;color:#0b4778;background:white;border-radius:6px;padding:12px 22px;font-size:12px;font-weight:700;cursor:pointer}
+.more-btn:hover{background:#eaf3fa}
+.empty-state,.noscript{text-align:center;background:#fff;border:1px dashed #cbd8e4;border-radius:8px;padding:28px;color:#63758a;font-size:13px;line-height:1.6;margin-top:18px}
+.footer{min-height:130px;background:var(--navy);color:#dce8f3;position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:24px}
+.footer>img{position:absolute;width:160px;height:160px;object-fit:contain;right:max(5%,calc((100% - 1000px)/2));opacity:.13}
+.footer-content{display:flex;flex-direction:column;gap:7px;position:relative;z-index:1;text-align:center}
+.footer-content strong{font-size:11px;letter-spacing:2px}
+.footer-content span{font-size:10px;color:#9fb2c6}
+.footer-mark{position:absolute;left:max(5%,calc((100% - 1000px)/2));font:800 25px "Barlow Condensed",sans-serif;color:rgba(255,255,255,.15);letter-spacing:2px}
+@media(max-width:650px){
+ .hero{min-height:280px;background-position:38% center}
+ .topline{padding:15px 18px}.brand{width:145px;height:60px}.event-tag{font-size:8px;padding:7px 8px;letter-spacing:1px}
+ .hero-copy{padding:0 20px 42px;margin-top:18px}h1{font-size:49px}.subtitle{font-size:13px;max-width:330px}
+ .container{padding:0 12px 38px;margin-top:-22px}
+ .search-panel{padding:17px 14px 14px;border-radius:10px}
+ .search-wrap{height:52px;padding:0 10px}.search-wrap input{font-size:13px}
+ .filters{gap:6px}.filter{padding:8px 11px;font-size:11px}
+ .results{grid-template-columns:1fr;gap:8px;margin-top:12px}
+ .song-card{padding:12px 13px}.song-title{font-size:13px}
+ .footer-mark{display:none}.footer>img{right:-28px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

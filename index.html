@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071a35">
+  <meta name="description" content="Consulte o catálogo de músicas do karaokê da Escola Superior de Guerra.">
+  <title>Karaokê ESG | Consulta de músicas</title>
+  <link rel="icon" href="assets/logo-esg-branco.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-shade"></div>
+    <div class="topline">
+      <img class="brand" src="assets/logo-esg-branco.webp" alt="Escola Superior de Guerra">
+      <span class="event-tag">CONSULTA DE MÚSICAS</span>
+    </div>
+    <div class="hero-copy">
+      <p class="eyebrow">ESCOLA SUPERIOR DE GUERRA</p>
+      <h1>Encontre sua música.</h1>
+      <p class="subtitle">Pesquise pelo cantor, título ou número e prepare sua apresentação.</p>
+    </div>
+    <div class="hero-rule"></div>
+  </header>
+
+  <main class="container">
+    <section class="search-panel" aria-label="Pesquisa do catálogo">
+      <label for="searchInput">Pesquisar no repertório</label>
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Ex.: Roberto Carlos, Evidências ou 03755" autocomplete="off" spellcheck="false">
+        <button id="clearBtn" class="clear-btn" type="button" aria-label="Limpar pesquisa" hidden>Limpar</button>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrar categoria">
+        <button class="filter active" data-category="Todas" type="button">Todas</button>
+        <button class="filter" data-category="Nacionais" type="button">Nacionais</button>
+        <button class="filter" data-category="Internacionais" type="button">Internacionais</button>
+      </div>
+      <div class="result-summary" aria-live="polite">
+        <span id="resultCount">Carregando catálogo…</span>
+        <span id="categoryHint">Digite para pesquisar</span>
+      </div>
+    </section>
+
+    <section id="results" class="results" aria-label="Resultados da pesquisa"></section>
+    <div class="more-wrap">
+      <button id="moreBtn" class="more-btn" type="button" hidden>Mostrar mais músicas</button>
+    </div>
+    <p id="emptyState" class="empty-state" hidden>Nenhuma música encontrada. Confira a grafia ou tente pesquisar apenas parte do nome.</p>
+    <noscript><p class="noscript">Ative o JavaScript do navegador para consultar o catálogo.</p></noscript>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/esg-silhueta-cinza.webp" alt="" aria-hidden="true">
+    <div class="footer-content">
+      <strong>ESCOLA SUPERIOR DE GUERRA</strong>
+      <span>Catálogo de karaokê · Consulta digital</span>
+    </div>
+    <span class="footer-mark">ESG</span>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
